@@ -10,6 +10,12 @@ margin-top: 2%;
 	color:white;
 	text-align:center;
 }
+.contactText {
+	font-family: "Times New Roman", Times, serif;
+	font-size: 20px;
+	color:white;
+	text-align: center;
+}
 
 .showsText {
 	font-family: "Times New Roman", Times, serif;
